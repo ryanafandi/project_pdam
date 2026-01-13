@@ -4,11 +4,11 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Direktur\DirekturController;
 use App\Http\Controllers\Direktur\RabApprovalController;
 use App\Http\Controllers\Direktur\SpkController;
+use App\Http\Controllers\Direktur\PemasanganController; 
 
 // Dashboard Approval (default ke daftar "menunggu")
 Route::get('/', [DirekturController::class, 'index']);
 
-// =================== Approval Pendaftaran =================== //
 // =================== Approval Pendaftaran =================== //
 
 // ganti dari 'approval/pendaftaran' jadi 'pendaftaran'
@@ -51,3 +51,9 @@ Route::get('spk/{id}/preview',   [SpkController::class, 'preview'])->name('direk
 // Route Aksi Approval
 Route::post('spk/{id}/approve',  [SpkController::class, 'approve'])->name('direktur.spk.approve');
 Route::post('spk/{id}/reject',   [SpkController::class, 'reject'])->name('direktur.spk.reject');
+
+
+// =================== MONITORING PEMASANGAN =================== //
+Route::get('pemasangan', [PemasanganController::class, 'index']);
+Route::get('pemasangan/{id}', [PemasanganController::class, 'show']);
+

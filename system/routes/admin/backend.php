@@ -7,6 +7,8 @@ use App\Http\Controllers\Admin\SpkoController;
 use App\Http\Controllers\Admin\RabController as AdminRabController;
 use App\Http\Controllers\Admin\DokumenBiayaController;
 use App\Http\Controllers\Admin\SpkController;
+use App\Http\Controllers\Admin\PemasanganController; 
+
 
 // Dashboard
 Route::get('/', [DashboardController::class, 'index']);
@@ -117,3 +119,7 @@ Route::prefix('spk')->name('admin.spk.')->group(function () {
 
 Route::get('spk/{id}/print', [SpkController::class, 'print'])->name('admin.spk.print');
 Route::post('spk/{id}/send', [SpkController::class, 'sendToDirector'])->name('admin.spk.send');
+
+// =================== MONITORING PEMASANGAN =================== //
+Route::get('pemasangan', [PemasanganController::class, 'index']);
+Route::get('pemasangan/{id}', [PemasanganController::class, 'show']);

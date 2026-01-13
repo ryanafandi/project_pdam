@@ -1,3 +1,0 @@
-<x-direktur>
-
-</x-direktur>

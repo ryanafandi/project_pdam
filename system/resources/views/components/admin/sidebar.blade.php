@@ -42,7 +42,7 @@
 
             // Pisahkan RAB dan Dokumen Biaya
             $rabActive          = request()->is('admin/rab') || request()->is('admin/rab/*');
-            $dokBiayaActive     = request()->is('admin/dokumen-biaya') || request()->is('admin/dokumen-biaya/*');
+            $dokBiayaActive     = request()->is('admin/dokumen_biaya') || request()->is('admin/dokumen_biaya/*');
 
             $pemasanganActive   = request()->is('admin/pemasangan') || request()->is('admin/pemasangan/*');
 
